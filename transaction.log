@@ -1,0 +1,16 @@
+2024-11-30 03:27:23.178639 | Student ID: 555555555 | Workshop: investment | Location: college of buisness | Date&Time: 2025-02-01  | Status: Failed - Already Booked
+2024-11-30 03:27:28.261709 | Student ID: 555555555 | Workshop: stock  | Location: college of buisness | Date&Time: 2025-01-20  | Status: Failed - No Available Spots
+2024-11-30 03:27:33.561417 | Student ID: 555555555 | Workshop: fashion | Location: college of fashion | Date&Time: 2025-01-01  | Status: Failed - Already Booked
+2024-11-30 03:27:38.508724 | Student ID: 555555555 | Workshop: design | Location: KSU hall  | Date&Time: 2024-12-20  | Status: Success
+2024-11-30 03:29:50.828101 | Student ID: 333333333 | Workshop: fashion | Location: college of fashion | Date&Time: 2025-01-01  | Status: Success
+2024-11-30 14:34:36.870403 | Student ID: 555555555 | Workshop: design | Location: KSU hall  | Date&Time: 2024-12-20  | Status: Failed - Already Booked
+2024-11-30 14:34:48.220840 | Student ID: 555555555 | Workshop: investment | Location: college of buisness | Date&Time: 2025-02-01  | Status: Failed - Already Booked
+2024-11-30 14:34:52.138348 | Student ID: 555555555 | Workshop: stock  | Location: college of buisness | Date&Time: 2025-01-20  | Status: Failed - No Available Spots
+2024-11-30 14:35:05.387486 | Student ID: 555555555 | Workshop: fashion | Location: college of fashion | Date&Time: 2025-01-01  | Status: Failed - Already Booked
+2024-11-30 14:35:26.002431 | Student ID: 333333333 | Workshop: fashion | Location: college of fashion | Date&Time: 2025-01-01  | Status: Failed - Already Booked
+2024-11-30 14:35:33.421388 | Student ID: 333333333 | Workshop: design | Location: KSU hall  | Date&Time: 2024-12-20  | Status: Success
+2024-11-30 14:47:25.561491 | Student ID: 444444444 | Workshop: fashion | Location: college of fashion | Date&Time: 2025-01-01  | Status: Success
+2024-11-30 14:47:30.458373 | Student ID: 444444444 | Workshop: design | Location: KSU hall  | Date&Time: 2024-12-20  | Status: Success
+2024-11-30 22:37:02.685447 | Student ID: 565656565 | Workshop: stock  | Location: college of buisness | Date&Time: 2025-01-20  | Status: Failed - No Available Spots
+2024-11-30 22:42:54.536260 | Student ID: 565656565 | Workshop: oracle | Location: college of computer | Date&Time: 2024-12-25  | Status: Success
+2024-11-30 23:11:07.416396 | Student ID: 555555555 | Workshop: fashion | Location: college of fashion | Date&Time: 2025-01-01  | Status: Failed - Already Booked

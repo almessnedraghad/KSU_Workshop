@@ -1,0 +1,44 @@
+import sqlite3
+
+# Connect to SQLite database
+conn = sqlite3.connect("whorshop.db")
+
+# Create tables
+conn.execute('''
+CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    first_name TEXT,
+    last_name TEXT,
+    student_id TEXT UNIQUE,
+    email TEXT UNIQUE,
+    phone TEXT,
+    password_hash TEXT,
+   #role TEXT
+)
+''')
+
+
+conn.execute('''
+CREATE TABLE IF NOT EXISTS workshops (
+    workshop_id INTEGER PRIMARY KEY,
+    name TEXT,
+    location TEXT,
+    capacity INTEGER,
+    date_time TEXT,
+    current_bookings INTEGER DEFAULT 0
+)
+''')
+conn.commit()
+
+
+conn.execute('''
+CREATE TABLE IF NOT EXISTS bookings (
+    booking_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    student_id TEXT,
+    workshop_id INTEGER,
+    FOREIGN KEY(student_id) REFERENCES users(student_id),
+    FOREIGN KEY(workshop_id) REFERENCES workshops(workshop_id)
+)
+''')
+
+conn.commit()
